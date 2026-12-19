@@ -1,6 +1,6 @@
 cask "tiny-usage-personal" do
-  version "1.4.4-personal"
-  sha256 "2bf1914638ee23e6777ae02ae7332380695c955deaa80b1f0ef0fe43c8f8d527"
+  version "1.4.5-personal"
+  sha256 "8b65852647ee60d6820b8336ba42ae318887f2396c7765d5ab56dbe821d14e2c"
 
   url "https://github.com/AhaYue/tiny-usage/releases/download/v#{version}/TinyUsage-#{version}.dmg"
   name "Tiny Usage (Personal)"
